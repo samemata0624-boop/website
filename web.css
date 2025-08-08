@@ -1,0 +1,67 @@
+header{
+    display: flex;
+    padding: 30px 60px;
+    justify-content: space-between;
+    }
+
+ul{
+    display: flex;
+}
+
+li{
+    margin-right: 20px;
+    margin-left: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+a:hover{
+    color: red;
+    transition: 0.3s;
+}
+
+.logo{
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.firstview {
+    background-color: gray;
+    color: white;
+    background-image: url(22421725_m.jpg);
+    background-size: cover;
+    background-position-y: 60%;
+    padding: 200px 100px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.firstview h1{
+    font-size: 50px;
+}
+
+.firstview p{
+    font-size: 24px;
+}
+
+.firstview a{
+    display: inline-block;
+    font-size: 18px;
+    background-color: red;
+    padding: 15px 40px;
+    border-radius: 5px;
+}
+
+.firstview a:hover{
+    color: white;
+    background-color: #fc5249;
+}
+
+.firstview .firstview-copy{
+    margin-bottom: 40px;
+    text-shadow: 0px 0px 10px black;
+}
+
+
+
+
